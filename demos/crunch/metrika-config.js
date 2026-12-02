@@ -1,2 +1,2 @@
-// Set to the ID of the dedicated CRUNCH! demo counter. Zero = no transmission.
-window.CRUNCH_METRIKA_ID = 0;
+// Dedicated CRUNCH! demonstration counter; consent required before initialization.
+window.CRUNCH_METRIKA_ID = 114838620;
